@@ -1,0 +1,6 @@
+Accuracy: 91.93%
+AUPRC: 0.4881
+ROC_AUC: 0.9218
+Confusion_Matrix:
+[[507841  44598]
+ [    96   1547]]

@@ -1,0 +1,15 @@
+# Ignore data directory (huge file size > 400MB)
+archive/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local environment / system files
+.DS_Store
+Thumbs.db
+
+# Ignore local Streamlit config (optional)
+.streamlit/

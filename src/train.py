@@ -8,7 +8,6 @@ import seaborn as sns
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import classification_report, confusion_matrix, precision_recall_curve, auc, roc_curve, roc_auc_score
 import lightgbm as lgb
-import xgboost as xgb
 
 # Add src to python path if needed
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))

@@ -57,7 +57,7 @@ Evaluating on the test split yields the following statistics:
 ### Prerequisites
 Make sure you have the required packages installed:
 ```bash
-pip install pandas scikit-learn matplotlib seaborn lightgbm xgboost streamlit
+pip install pandas scikit-learn matplotlib seaborn lightgbm streamlit
 ```
 
 ### 1. Run the Step-by-Step Console Walkthrough
